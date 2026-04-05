@@ -2,11 +2,16 @@ import argparse
 import os
 import numpy as np
 import pickle as pkl
+from qiskit_ibm_runtime import QiskitRuntimeService
 
-from qiskit import IBMQ
-from qiskit_ibm_provider import IBMProvider
+
+try:
+    from qiskit_ibm_provider import IBMProvider
+except ImportError:
+    IBMProvider = None  # optional when using local device properties
 from elivagar.utils.dataset_circuit_hyperparams import dataset_circuit_hyperparams
 from elivagar.circuits.device_aware import generate_device_aware_gate_circ
+from get_ibm_backend_info import get_ibm_backend_info_json
 
 def main():
     parser = argparse.ArgumentParser()
@@ -22,6 +27,8 @@ def main():
     parser.add_argument('--num_meas_qubits', type=int, default=None, help='the number of qubits to be measured')
     parser.add_argument('--num_trial_mappings', type=int, default=100, help='the number of trial qubit mappings to consider')
     parser.add_argument('--temp', type=float, default=0.1, help='the temperature of the softmax distributions to sample from')
+    parser.add_argument('--ibm_device_properties_path', type=str, default=None, help='the path to the ibm device properties pkl file')
+    parser.add_argument('--date', type=str, default=None, help='the date of the device properties to use in the format YYYY-MM-DD')
     parser.add_argument('--braket_device_properties_path', type=str, default=None, help='the path to the brakte device properties pkl file')
     
     args = parser.parse_args()
@@ -44,19 +51,24 @@ def main():
         args.num_embeds = curr_dataset_hyperparams['num_embeds']
        
     if args.num_meas_qubits is None:
-        args.num_meas_qubits = curr_dataset_hyperparams['num_meas_qubits']    
-    
-    if args.braket_device_properties_path is None:
-        try:
-            provider = IBMProvider(token='83eba755765be1c9ae5842f4ccec919e00503a4cccaec4a39ee7ee74e016a8a5a5e5ab7a6bf1cdf167c692ab2c8cab1ca41a004f50251efc17dd81cb05645194')
-        except:
-            provider = IBMProvider()
+        args.num_meas_qubits = curr_dataset_hyperparams['num_meas_qubits']   
 
-        backend = provider.get_backend(args.device_name)
-        dev_properties = None
-    else:
-        backend = None
-        dev_properties = pkl.load(open(args.braket_device_properties_path, 'rb'))
+    
+    if args.ibm_device_properties_path is not None:
+       props_dict, conf_dict,basis_gates, coupling_map,num_device_qubits = get_ibm_backend_info_json(args.ibm_device_properties_path, args.device_name, args.date)
+
+    
+    # if args.braket_device_properties_path is None:
+    #     try:
+    #         provider = IBMProvider(token='83eba755765be1c9ae5842f4ccec919e00503a4cccaec4a39ee7ee74e016a8a5a5e5ab7a6bf1cdf167c692ab2c8cab1ca41a004f50251efc17dd81cb05645194')
+    #     except:
+    #         provider = IBMProvider()
+
+    #     backend = provider.get_backend(args.device_name)
+    #     dev_properties = None
+    # else:
+    #     backend = None
+    #     dev_properties = pkl.load(open(args.braket_device_properties_path, 'rb'))
     
     for i in range(args.num_circs):
         curr_circ_dir = os.path.join(args.save_dir, f'circ_{i + 1}')
@@ -66,13 +78,15 @@ def main():
             
         ent_prob = np.random.sample()
         
+       
+
         circ_gates, gate_params, inputs_bounds, weights_bounds, selected_mapping, meas_qubits = generate_device_aware_gate_circ(
-            backend, args.num_qubits, args.num_embeds, args.num_params, ent_prob, args.add_rotations, args.param_focus,
-            args.num_meas_qubits, args.num_trial_mappings, args.temp, braket_device_properties=dev_properties
+            args.device_name, props_dict, conf_dict,basis_gates, coupling_map,num_device_qubits, args.date, args.num_qubits, args.num_embeds, args.num_params, ent_prob, args.add_rotations, args.param_focus,
+            args.num_meas_qubits, args.num_trial_mappings, args.temp
         )
         
         np.savetxt(os.path.join(curr_circ_dir, 'gates.txt'), circ_gates, fmt="%s")
-        np.savetxt(os.path.join(curr_circ_dir, 'gate_params.txt'), gate_params, fmt="%s")
+        np.savetxt(os.path.join(curr_circ_dir, 'gate_params.txt'), np.asarray(gate_params, dtype = object), fmt="%s")
         np.savetxt(os.path.join(curr_circ_dir, 'inputs_bounds.txt'), inputs_bounds)
         np.savetxt(os.path.join(curr_circ_dir, 'weights_bounds.txt'), weights_bounds)
         np.savetxt(os.path.join(curr_circ_dir, 'qubit_mapping.txt'), selected_mapping)

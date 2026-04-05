@@ -1,0 +1,303 @@
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_1 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_1/run_1
+Loss: 1.5289602915445963 | Acc: 0.55 | Noiseless Acc: 0.55
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_1/run_2
+Loss: 1.5270505587259928 | Acc: 0.55 | Noiseless Acc: 0.55
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_1/run_3
+Loss: 1.6487923304239909 | Acc: 0.525 | Noiseless Acc: 0.55
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_1/run_4
+Loss: 1.491883150736491 | Acc: 0.5666666666666667 | Noiseless Acc: 0.5666666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_1/run_5
+Loss: 1.7873699824015299 | Acc: 0.39166666666666666 | Noiseless Acc: 0.375
+0
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_2 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_2/run_1
+Loss: 1.9810598691304524 | Acc: 0.2833333333333333 | Noiseless Acc: 0.4666666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_2/run_2
+Loss: 1.631442133585612 | Acc: 0.375 | Noiseless Acc: 0.4083333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_2/run_3
+Loss: 1.6297958691914876 | Acc: 0.4083333333333333 | Noiseless Acc: 0.3333333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_2/run_4
+Loss: 1.6369845072428386 | Acc: 0.375 | Noiseless Acc: 0.4666666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_2/run_5
+Loss: 1.6389182090759278 | Acc: 0.35833333333333334 | Noiseless Acc: 0.30833333333333335
+1
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_3 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_3/run_1
+Loss: 1.180447514851888 | Acc: 0.7 | Noiseless Acc: 0.7
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_3/run_2
+Loss: 1.1726002057393392 | Acc: 0.6916666666666667 | Noiseless Acc: 0.7
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_3/run_3
+Loss: 1.1740703264872232 | Acc: 0.675 | Noiseless Acc: 0.6833333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_3/run_4
+Loss: 1.1293806711832681 | Acc: 0.7 | Noiseless Acc: 0.7
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_3/run_5
+Loss: 1.1957253456115722 | Acc: 0.65 | Noiseless Acc: 0.65
+2
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_4 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_4/run_1
+Loss: 2.146677780151367 | Acc: 0.36666666666666664 | Noiseless Acc: 0.5166666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_4/run_2
+Loss: 2.28513978322347 | Acc: 0.2 | Noiseless Acc: 0.475
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_4/run_3
+Loss: 2.251066525777181 | Acc: 0.30833333333333335 | Noiseless Acc: 0.48333333333333334
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_4/run_4
+Loss: 2.201487922668457 | Acc: 0.24166666666666667 | Noiseless Acc: 0.5833333333333334
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_4/run_5
+Loss: 2.1782671928405763 | Acc: 0.3333333333333333 | Noiseless Acc: 0.5583333333333333
+3
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_5 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_5/run_1
+Loss: 1.550500742594401 | Acc: 0.4166666666666667 | Noiseless Acc: 0.4166666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_5/run_2
+Loss: 1.5468823750813803 | Acc: 0.4083333333333333 | Noiseless Acc: 0.425
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_5/run_3
+Loss: 1.5403790791829428 | Acc: 0.425 | Noiseless Acc: 0.4166666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_5/run_4
+Loss: 1.4239263216654459 | Acc: 0.4583333333333333 | Noiseless Acc: 0.43333333333333335
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_5/run_5
+Loss: 1.4675941149393716 | Acc: 0.35 | Noiseless Acc: 0.425
+4
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_6 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_6/run_1
+Loss: 1.2761853535970051 | Acc: 0.6083333333333333 | Noiseless Acc: 0.6083333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_6/run_2
+Loss: 1.265518601735433 | Acc: 0.6666666666666666 | Noiseless Acc: 0.6833333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_6/run_3
+Loss: 1.2467114130655925 | Acc: 0.6166666666666667 | Noiseless Acc: 0.6
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_6/run_4
+Loss: 1.2306913057963054 | Acc: 0.6333333333333333 | Noiseless Acc: 0.65
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_6/run_5
+Loss: 1.2588309605916341 | Acc: 0.5833333333333334 | Noiseless Acc: 0.5833333333333334
+5
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_7 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_7/run_1
+Loss: 1.6455180803934732 | Acc: 0.49166666666666664 | Noiseless Acc: 0.48333333333333334
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_7/run_2
+Loss: 1.6029008229573567 | Acc: 0.4583333333333333 | Noiseless Acc: 0.48333333333333334
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_7/run_3
+Loss: 1.6199026743570963 | Acc: 0.45 | Noiseless Acc: 0.4666666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_7/run_4
+Loss: 1.619610595703125 | Acc: 0.48333333333333334 | Noiseless Acc: 0.5
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_7/run_5
+Loss: 1.6258239110310873 | Acc: 0.45 | Noiseless Acc: 0.475
+6
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_8 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_8/run_1
+Loss: 1.5719356218973795 | Acc: 0.5 | Noiseless Acc: 0.4
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_8/run_2
+Loss: 1.6036479949951172 | Acc: 0.525 | Noiseless Acc: 0.55
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_8/run_3
+Loss: 1.5536527951558432 | Acc: 0.5416666666666666 | Noiseless Acc: 0.5416666666666666
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_8/run_4
+Loss: 1.564910062154134 | Acc: 0.4583333333333333 | Noiseless Acc: 0.4083333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_8/run_5
+Loss: 1.6334200223286948 | Acc: 0.38333333333333336 | Noiseless Acc: 0.45
+7
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_9 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_9/run_1
+Loss: 1.193449846903483 | Acc: 0.6333333333333333 | Noiseless Acc: 0.65
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_9/run_2
+Loss: 1.1374499003092449 | Acc: 0.7083333333333334 | Noiseless Acc: 0.7166666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_9/run_3
+Loss: 1.22197691599528 | Acc: 0.65 | Noiseless Acc: 0.6583333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_9/run_4
+Loss: 1.1207670847574869 | Acc: 0.725 | Noiseless Acc: 0.7166666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_9/run_5
+Loss: 1.250852394104004 | Acc: 0.6583333333333333 | Noiseless Acc: 0.6833333333333333
+8
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_10 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_10/run_1
+Loss: 1.490995184580485 | Acc: 0.55 | Noiseless Acc: 0.55
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_10/run_2
+Loss: 1.4218316078186035 | Acc: 0.55 | Noiseless Acc: 0.5583333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_10/run_3
+Loss: 1.4855230649312336 | Acc: 0.5583333333333333 | Noiseless Acc: 0.5416666666666666
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_10/run_4
+Loss: 1.473654556274414 | Acc: 0.5333333333333333 | Noiseless Acc: 0.5416666666666666
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_10/run_5
+Loss: 1.469708506266276 | Acc: 0.5333333333333333 | Noiseless Acc: 0.5666666666666667
+9
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_11 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_11/run_1
+Loss: 1.6093976974487305 | Acc: 0.5166666666666667 | Noiseless Acc: 0.5083333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_11/run_2
+Loss: 1.6036334355672202 | Acc: 0.5083333333333333 | Noiseless Acc: 0.5166666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_11/run_3
+Loss: 1.6258872985839843 | Acc: 0.48333333333333334 | Noiseless Acc: 0.49166666666666664
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_11/run_4
+Loss: 1.6097968101501465 | Acc: 0.5083333333333333 | Noiseless Acc: 0.5083333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_11/run_5
+Loss: 1.6218623479207357 | Acc: 0.5083333333333333 | Noiseless Acc: 0.5083333333333333
+10
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_12 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_12/run_1
+Loss: 1.2919467290242512 | Acc: 0.625 | Noiseless Acc: 0.6416666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_12/run_2
+Loss: 1.2380321820576985 | Acc: 0.6583333333333333 | Noiseless Acc: 0.6416666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_12/run_3
+Loss: 1.2308298428853353 | Acc: 0.65 | Noiseless Acc: 0.6833333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_12/run_4
+Loss: 1.1591266949971517 | Acc: 0.6583333333333333 | Noiseless Acc: 0.6833333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_12/run_5
+Loss: 1.2039000511169433 | Acc: 0.6666666666666666 | Noiseless Acc: 0.675
+11
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_13 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_13/run_1
+Loss: 1.5790821711222331 | Acc: 0.5 | Noiseless Acc: 0.5
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_13/run_2
+Loss: 1.5752704620361329 | Acc: 0.5 | Noiseless Acc: 0.5166666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_13/run_3
+Loss: 1.5978874524434408 | Acc: 0.48333333333333334 | Noiseless Acc: 0.525
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_13/run_4
+Loss: 1.6018335660298666 | Acc: 0.4666666666666667 | Noiseless Acc: 0.5166666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_13/run_5
+Loss: 1.5918539047241211 | Acc: 0.525 | Noiseless Acc: 0.5083333333333333
+12
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_14 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_14/run_1
+Loss: 1.3508682250976562 | Acc: 0.6333333333333333 | Noiseless Acc: 0.6416666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_14/run_2
+Loss: 1.342904758453369 | Acc: 0.5916666666666667 | Noiseless Acc: 0.5416666666666666
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_14/run_3
+Loss: 1.3237433433532715 | Acc: 0.65 | Noiseless Acc: 0.65
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_14/run_4
+Loss: 1.343565082550049 | Acc: 0.5916666666666667 | Noiseless Acc: 0.575
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_14/run_5
+Loss: 1.3041207313537597 | Acc: 0.6333333333333333 | Noiseless Acc: 0.6083333333333333
+13
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_15 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_15/run_1
+Loss: 1.3927574157714844 | Acc: 0.625 | Noiseless Acc: 0.5916666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_15/run_2
+Loss: 1.3680134137471518 | Acc: 0.5666666666666667 | Noiseless Acc: 0.575
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_15/run_3
+Loss: 1.3667201360066732 | Acc: 0.6 | Noiseless Acc: 0.5833333333333334
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_15/run_4
+Loss: 1.3750728289286296 | Acc: 0.6166666666666667 | Noiseless Acc: 0.6333333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_15/run_5
+Loss: 1.3961861610412598 | Acc: 0.575 | Noiseless Acc: 0.5833333333333334
+14
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_16 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_16/run_1
+Loss: 2.4348618189493814 | Acc: 0.4166666666666667 | Noiseless Acc: 0.4166666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_16/run_2
+Loss: 2.483565171559652 | Acc: 0.44166666666666665 | Noiseless Acc: 0.44166666666666665
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_16/run_3
+Loss: 2.5522496541341146 | Acc: 0.4083333333333333 | Noiseless Acc: 0.4
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_16/run_4
+Loss: 2.4892741521199544 | Acc: 0.4166666666666667 | Noiseless Acc: 0.4166666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_16/run_5
+Loss: 2.434468078613281 | Acc: 0.4166666666666667 | Noiseless Acc: 0.4166666666666667
+15
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_17 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_17/run_1
+Loss: 1.0149730682373046 | Acc: 0.7416666666666667 | Noiseless Acc: 0.725
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_17/run_2
+Loss: 1.1055767059326171 | Acc: 0.7 | Noiseless Acc: 0.6833333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_17/run_3
+Loss: 1.022226587931315 | Acc: 0.6916666666666667 | Noiseless Acc: 0.6833333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_17/run_4
+Loss: 1.1478663444519044 | Acc: 0.7333333333333333 | Noiseless Acc: 0.725
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_17/run_5
+Loss: 1.018744405110677 | Acc: 0.7083333333333334 | Noiseless Acc: 0.7083333333333334
+16
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_18 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_18/run_1
+Loss: 1.3596904754638672 | Acc: 0.625 | Noiseless Acc: 0.6416666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_18/run_2
+Loss: 1.3365900993347168 | Acc: 0.5416666666666666 | Noiseless Acc: 0.575
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_18/run_3
+Loss: 1.3365569750467936 | Acc: 0.6 | Noiseless Acc: 0.6166666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_18/run_4
+Loss: 1.3180399576822917 | Acc: 0.65 | Noiseless Acc: 0.6333333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_18/run_5
+Loss: 1.4034270922342935 | Acc: 0.5833333333333334 | Noiseless Acc: 0.6083333333333333
+17
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_19 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_19/run_1
+Loss: 2.2657097816467284 | Acc: 0.4166666666666667 | Noiseless Acc: 0.4166666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_19/run_2
+Loss: 2.263174565633138 | Acc: 0.4166666666666667 | Noiseless Acc: 0.4166666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_19/run_3
+Loss: 2.276371192932129 | Acc: 0.4083333333333333 | Noiseless Acc: 0.4083333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_19/run_4
+Loss: 2.282091808319092 | Acc: 0.4083333333333333 | Noiseless Acc: 0.4083333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_19/run_5
+Loss: 2.2904966672261557 | Acc: 0.4083333333333333 | Noiseless Acc: 0.4083333333333333
+18
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_20 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_20/run_1
+Loss: 1.2093546867370606 | Acc: 0.7083333333333334 | Noiseless Acc: 0.7083333333333334
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_20/run_2
+Loss: 1.213640276590983 | Acc: 0.7 | Noiseless Acc: 0.6833333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_20/run_3
+Loss: 1.1901978174845378 | Acc: 0.6833333333333333 | Noiseless Acc: 0.6916666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_20/run_4
+Loss: 1.2065853118896483 | Acc: 0.725 | Noiseless Acc: 0.7083333333333334
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_20/run_5
+Loss: 1.2657512029012044 | Acc: 0.6583333333333333 | Noiseless Acc: 0.6416666666666667
+19
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_21 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_21/run_1
+Loss: 1.3610393842061361 | Acc: 0.5833333333333334 | Noiseless Acc: 0.5833333333333334
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_21/run_2
+Loss: 1.3865906079610189 | Acc: 0.575 | Noiseless Acc: 0.5833333333333334
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_21/run_3
+Loss: 1.3622927029927572 | Acc: 0.6 | Noiseless Acc: 0.6
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_21/run_4
+Loss: 1.3676128705342612 | Acc: 0.5666666666666667 | Noiseless Acc: 0.575
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_21/run_5
+Loss: 1.3727130889892578 | Acc: 0.5333333333333333 | Noiseless Acc: 0.525
+20
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_22 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_22/run_1
+Loss: 1.1325037956237793 | Acc: 0.6833333333333333 | Noiseless Acc: 0.6916666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_22/run_2
+Loss: 1.1737350781758626 | Acc: 0.6583333333333333 | Noiseless Acc: 0.6916666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_22/run_3
+Loss: 1.1279102643330892 | Acc: 0.7 | Noiseless Acc: 0.7
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_22/run_4
+Loss: 1.195782438913981 | Acc: 0.6833333333333333 | Noiseless Acc: 0.675
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_22/run_5
+Loss: 1.1160040219624838 | Acc: 0.6833333333333333 | Noiseless Acc: 0.6916666666666667
+21
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_23 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_23/run_1
+Loss: 1.335876210530599 | Acc: 0.5666666666666667 | Noiseless Acc: 0.575
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_23/run_2
+Loss: 1.303234068552653 | Acc: 0.5916666666666667 | Noiseless Acc: 0.6
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_23/run_3
+Loss: 1.3024651527404785 | Acc: 0.575 | Noiseless Acc: 0.625
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_23/run_4
+Loss: 1.2843575159708658 | Acc: 0.6333333333333333 | Noiseless Acc: 0.625
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_23/run_5
+Loss: 1.3272013028462728 | Acc: 0.5916666666666667 | Noiseless Acc: 0.6
+22
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_24 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_24/run_1
+Loss: 1.4543502807617188 | Acc: 0.5916666666666667 | Noiseless Acc: 0.6
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_24/run_2
+Loss: 1.5624332110087076 | Acc: 0.5416666666666666 | Noiseless Acc: 0.5416666666666666
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_24/run_3
+Loss: 1.4543115297953289 | Acc: 0.6 | Noiseless Acc: 0.6083333333333333
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_24/run_4
+Loss: 1.471198844909668 | Acc: 0.6083333333333333 | Noiseless Acc: 0.6
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_24/run_5
+Loss: 1.459584903717041 | Acc: 0.5916666666666667 | Noiseless Acc: 0.6
+23
+Saving results in ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_25 noise_sim_2026-01-01
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_25/run_1
+Loss: 1.4117297490437826 | Acc: 0.6 | Noiseless Acc: 0.6
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_25/run_2
+Loss: 1.423480542500814 | Acc: 0.5583333333333333 | Noiseless Acc: 0.5916666666666667
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_25/run_3
+Loss: 1.4069323539733887 | Acc: 0.5416666666666666 | Noiseless Acc: 0.55
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_25/run_4
+Loss: 1.6251829147338868 | Acc: 0.31666666666666665 | Noiseless Acc: 0.39166666666666666
+Fetching param values from ./experiments/vowel_4/40_params/ibm_fez/elivagar/search_100_ibm_fez/trial_25/run_5
+Loss: 1.4148459752400717 | Acc: 0.5833333333333334 | Noiseless Acc: 0.6
+24
+0.6016666666666668
+Highest accuracy: 0.7416666666666667
+Time taken for vowel_4 94161.06136918068
